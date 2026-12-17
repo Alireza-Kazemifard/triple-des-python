@@ -1,0 +1,11 @@
+test_des_known_answer (test_triple_des.TestTripleDES.test_des_known_answer) ... ok
+test_ede_reference (test_triple_des.TestTripleDES.test_ede_reference) ... ok
+test_intermediate_zero_bytes (test_triple_des.TestTripleDES.test_intermediate_zero_bytes) ... ok
+test_invalid_inputs (test_triple_des.TestTripleDES.test_invalid_inputs) ... ok
+test_openssl_crosscheck (test_triple_des.TestTripleDES.test_openssl_crosscheck) ... ok
+test_roundtrips (test_triple_des.TestTripleDES.test_roundtrips) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.213s
+
+OK
