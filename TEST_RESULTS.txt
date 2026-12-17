@@ -6,6 +6,6 @@ test_openssl_crosscheck (test_triple_des.TestTripleDES.test_openssl_crosscheck) 
 test_roundtrips (test_triple_des.TestTripleDES.test_roundtrips) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.213s
+Ran 6 tests in 0.229s
 
 OK
